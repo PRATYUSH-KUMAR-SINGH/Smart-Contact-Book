@@ -1,0 +1,7 @@
+__pycache__/
+.sii/
+
+*.pyc
+
+contacts.json
+contacts.csv
